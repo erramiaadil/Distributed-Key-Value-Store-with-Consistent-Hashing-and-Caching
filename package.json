@@ -1,0 +1,13 @@
+{
+  "name": "consistent-hashing-kv-store",
+  "version": "1.0.0",
+  "description": "A simulated distributed key-value store using consistent hashing, node membership, caching, and failure simulation.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
